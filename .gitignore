@@ -1,0 +1,21 @@
+# Data files are never committed to this repository
+*.csv
+*.tsv
+*.RData
+*.rda
+*.rds
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.feather
+*.docx
+*.pdf
+data/
+
+# System and editor files
+.DS_Store
+.Rhistory
+.Rproj.user/
